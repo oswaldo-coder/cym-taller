@@ -680,9 +680,9 @@ import { supabase } from "./supabase";
       return { total, advance, balance, note };
     }
 
-    // Pega aquí la dirección web cuando publiques el sistema (ej. "https://tudominio.pe/")
-    const LINK_PUBLICO = "";
-    const linkSeguimiento = () => (LINK_PUBLICO || window.location.href.split("#")[0]) + "#seguimiento";
+    // Dirección pública que reciben los clientes por WhatsApp
+    const LINK_PUBLICO = "https://cym-taller2.vercel.app/";
+    const linkSeguimiento = () => LINK_PUBLICO + "#seguimiento";
 
     const leer = (key, def) => { try { return JSON.parse(localStorage.getItem(key)) || def; } catch { return def; } };
     const useSaved = (key, def) => {
